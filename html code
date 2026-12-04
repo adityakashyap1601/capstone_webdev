@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learnify - Learn Something New</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container navbar">
+            <h2 class="logo">Learnify<span>.</span></h2>
+
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#courses">Courses</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Welcome section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <p class="small-heading">WELCOME TO LEARNIFY</p>
+                <h1>Learn new skills and make your ideas happen.</h1>
+                <p>
+                    Learning something new does not have to be difficult.
+                    Find simple courses, learn at your own speed and take
+                    one small step towards your goals.
+                </p>
+                <a href="#courses" class="btn">Explore Courses</a>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80"
+                     alt="Students studying together">
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses section -->
+    <section class="section" id="courses">
+        <div class="container">
+            <div class="section-title">
+                <p class="small-heading">WHAT CAN YOU LEARN?</p>
+                <h2>Popular Courses</h2>
+                <p>Here are a few courses to help you get started.</p>
+            </div>
+
+            <div class="course-list">
+                <div class="course-card">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=80"
+                         alt="Laptop used for web development">
+                    <div class="course-info">
+                        <p class="category">WEB DEVELOPMENT</p>
+                        <h3>Learn HTML and CSS</h3>
+                        <p>Start building your own web pages from scratch.</p>
+                        <div class="course-bottom">
+                            <span>Beginner friendly</span>
+                            <strong>Free</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=700&q=80"
+                         alt="Colourful graphic design work">
+                    <div class="course-info">
+                        <p class="category">DESIGN</p>
+                        <h3>Introduction to Graphic Design</h3>
+                        <p>Understand colours, layouts and basic design ideas.</p>
+                        <div class="course-bottom">
+                            <span>Beginner friendly</span>
+                            <strong>Free</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80"
+                         alt="Charts on a computer screen">
+                    <div class="course-info">
+                        <p class="category">BUSINESS</p>
+                        <h3>Business Basics</h3>
+                        <p>Learn the basics of planning and running a business.</p>
+                        <div class="course-bottom">
+                            <span>Beginner friendly</span>
+                            <strong>Free</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About section -->
+    <section class="about section" id="about">
+        <div class="container about-content">
+            <div>
+                <p class="small-heading">A LITTLE ABOUT US</p>
+                <h2>Learning should feel simple and enjoyable.</h2>
+            </div>
+            <div>
+                <p>
+                    Learnify is a sample online learning website made for
+                    students and people who want to improve their skills.
+                    The aim is to make learning feel friendly and less
+                    confusing, especially when you are just starting out.
+                </p>
+                <p>
+                    Choose a topic that interests you, practise regularly
+                    and remember that it is okay to learn at your own pace.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why choose us -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <p class="small-heading">WHY LEARN WITH US?</p>
+                <h2>Small steps make a big difference</h2>
+            </div>
+
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">01</div>
+                    <h3>Easy to follow</h3>
+                    <p>Start with basic topics and build your knowledge slowly.</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">02</div>
+                    <h3>Learn at your pace</h3>
+                    <p>Take your time and learn whenever it suits you.</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">03</div>
+                    <h3>Useful skills</h3>
+                    <p>Explore skills that can help with your studies and work.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact section -->
+    <section class="contact section" id="contact">
+        <div class="container contact-content">
+            <div>
+                <p class="small-heading">GET IN TOUCH</p>
+                <h2>Have a question?</h2>
+                <p>
+                    If you want to know more about a course, send us a message.
+                    We would be happy to hear from you.
+                </p>
+                <p class="email">Email: hello@learnify.example</p>
+            </div>
+
+            <form action="mailto:hello@learnify.example" method="post" enctype="text/plain">
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Your email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="message">Your message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+
+                <button type="submit" class="btn">Send Message</button>
+                <p class="form-note">This is a demo form. It opens your email application.</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p><strong>Learnify.</strong> Learning one step at a time.</p>
+            <p>&copy; 2026 Learnify. Student project.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
